@@ -3,7 +3,7 @@
   "dice_effects": {
     "Royal Chess Marble": {
       "top_hologram": {
-        "url": "https://raw.githubusercontent.com/balajimudraboina-droid/Hologram/main/Royal%20Chess%20Marble%20Top.png",
+        "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/Hologram/main/Royal%20Chess%20Marble%20Top.png",
         "cols": 3,
         "rows": 3,
         "active_frames": 9,
@@ -12,7 +12,7 @@
         "visibility": "opponents_only"
       },
       "overlap_medallion": {
-        "url": "https://raw.githubusercontent.com/balajimudraboina-droid/Hologram/main/Royal%20Chess%20Marble%20overlap.png",
+        "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/Hologram/main/Royal%20Chess%20Marble%20overlap.png",
         "cols": 4,
         "rows": 3,
         "active_frames": 11,
