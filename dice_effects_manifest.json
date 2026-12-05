@@ -1,0 +1,33 @@
+{
+  "manifest_version": 1,
+  "dice_effects": {
+    "Royal Chess Marble": {
+      "top_hologram": {
+        "url": "YOUR_GITHUB_RAW_LINK_FOR_TOP_HORSE_PNG",
+        "cols": 3,
+        "rows": 3,
+        "active_frames": 9,
+        "fps": 12,
+        "blend_mode": "normal",
+        "visibility": "opponents_only"
+      },
+      "overlap_medallion": {
+        "url": "YOUR_GITHUB_RAW_LINK_FOR_OVERLAP_MEDALLION_IMAGE",
+        "cols": 4,
+        "rows": 3,
+        "active_frames": 11,
+        "fps": 15,
+        "blend_mode": "screen",
+        "opponent_behavior": {
+          "enabled": true,
+          "z_zoom_scale": 1.0
+        },
+        "self_behavior": {
+          "enabled": true,
+          "z_zoom_start_scale": 1.0,
+          "z_zoom_peak_scale": 1.35
+        }
+      }
+    }
+  }
+}
