@@ -1,5 +1,5 @@
 {
-  "manifest_version": 1,
+  "manifest_version": 2,
   "dice_effects": {
     "Royal Chess Marble": {
       "top_hologram": {
@@ -27,6 +27,94 @@
           "z_zoom_start_scale": 1.0,
           "z_zoom_peak_scale": 1.35
         }
+      }
+    },
+    "Terracotta & Peacock Feather": {
+      "top_hologram": {
+        "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/Hologram/main/Terracotta%20%26%20Peacock%20Feather%20Top.webp",
+        "cols": 4,
+        "rows": 2,
+        "active_frames": 8,
+        "fps": 12,
+        "blend_mode": "normal",
+        "visibility": "opponents_only"
+      }
+    },
+    "Wooden Carved Totem": {
+      "top_hologram": {
+        "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/Hologram/main/Wooden%20Carved%20Totem%20Top.webp",
+        "cols": 4,
+        "rows": 2,
+        "active_frames": 8,
+        "fps": 12,
+        "blend_mode": "normal",
+        "visibility": "opponents_only"
+      }
+    },
+    "Royal Gold & Ivory": {
+      "top_hologram": {
+        "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/Hologram/main/Royal%20Gold%20%26%20Ivory%20Top.webp",
+        "cols": 4,
+        "rows": 2,
+        "active_frames": 8,
+        "fps": 12,
+        "blend_mode": "normal",
+        "visibility": "opponents_only"
+      }
+    },
+    "Pirate Treasure Chest": {
+      "top_hologram": {
+        "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/Hologram/main/Pirate%20Treasure%20Chest%20Top.webp",
+        "cols": 4,
+        "rows": 2,
+        "active_frames": 8,
+        "fps": 12,
+        "blend_mode": "normal",
+        "visibility": "opponents_only"
+      }
+    },
+    "Pharaoh Scarab & Lapis Lazuli": {
+      "top_hologram": {
+        "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/Hologram/main/Pharaoh%20Scarab%20%26%20Lapis%20Lazuli%20Top.webp",
+        "cols": 4,
+        "rows": 2,
+        "active_frames": 8,
+        "fps": 12,
+        "blend_mode": "normal",
+        "visibility": "opponents_only"
+      }
+    },
+    "Honeybee Hive Amber": {
+      "top_hologram": {
+        "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/Hologram/main/Honeybee%20Hive%20Amber%20Top.webp",
+        "cols": 4,
+        "rows": 2,
+        "active_frames": 8,
+        "fps": 12,
+        "blend_mode": "normal",
+        "visibility": "opponents_only"
+      }
+    },
+    "Bonsai Zen Garden": {
+      "top_hologram": {
+        "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/Hologram/main/Bonsai%20Zen%20Garden%20Top.webp",
+        "cols": 4,
+        "rows": 2,
+        "active_frames": 8,
+        "fps": 12,
+        "blend_mode": "normal",
+        "visibility": "opponents_only"
+      }
+    },
+    "Sakura Porcelain Kintsugi": {
+      "top_hologram": {
+        "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/Hologram/main/Sakura%20Porcelain%20Kintsugi%20Top.webp",
+        "cols": 4,
+        "rows": 2,
+        "active_frames": 8,
+        "fps": 12,
+        "blend_mode": "normal",
+        "visibility": "opponents_only"
       }
     }
   }
