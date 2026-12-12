@@ -1,5 +1,5 @@
 {
-  "manifest_version": 2,
+  "manifest_version": 3,
   "dice_effects": {
     "Royal Chess Marble": {
       "top_hologram": {
@@ -29,9 +29,9 @@
         }
       }
     },
-    "Terracotta & Peacock Feather": {
+    "Terracotta & Peacock": {
       "top_hologram": {
-        "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/Hologram/main/Terracotta%20%26%20Peacock%20Feather%20Top.webp",
+        "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/Hologram/main/Terracotta%20%26%20Peacock%20Top.webp",
         "cols": 4,
         "rows": 2,
         "active_frames": 8,
@@ -73,9 +73,9 @@
         "visibility": "opponents_only"
       }
     },
-    "Pharaoh Scarab & Lapis Lazuli": {
+    "Pharaoh Scarab & Lapis": {
       "top_hologram": {
-        "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/Hologram/main/Pharaoh%20Scarab%20%26%20Lapis%20Lazuli%20Top.webp",
+        "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/Hologram/main/Pharaoh%20Scarab%20%26%20Lapis%20Top.webp",
         "cols": 4,
         "rows": 2,
         "active_frames": 8,
